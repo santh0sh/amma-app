@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-19",
+ "weekday_ta": "சனிக்கிழமை",
+ "tamil_month": "மார்கழி",
+ "tamil_day": 4,
+ "tamil_date": "மார்கழி 4",
+ "items": [],
+ "weekday_note": {
+  "name": "சனி",
+  "note": "பெருமாள், ஆஞ்சநேயர், சனீஸ்வர பகவானுக்கு உகந்த நாள்."
+ },
+ "sheet": {
+  "date": {
+   "label": "தேதி",
+   "value": "4 - மார்கழி - பராபவ  சனி"
+  },
+  "nalla_neram": {
+   "label": "நல்ல நேரம்",
+   "value": "07:45 - 08:45 கா / AM  04:45 - 05:45 மா / PM"
+  },
+  "gowri_nalla_neram": {
+   "label": "கௌரி நல்ல நேரம்",
+   "value": "10:45 - 11:45 கா / AM  09:30 - 10:30 மா / PM"
+  },
+  "rahu_kalam": {
+   "label": "இராகு காலம்",
+   "value": "09.00 - 10.30"
+  },
+  "emagandam": {
+   "label": "எமகண்டம்",
+   "value": "01.30 - 03.00"
+  },
+  "kuligai": {
+   "label": "குளிகை",
+   "value": "06.00 - 07.30"
+  },
+  "soolam": {
+   "label": "சூலம்",
+   "value": "கிழக்கு  Kilakku"
+  },
+  "parigaram": {
+   "label": "பரிகாரம்",
+   "value": "தயிர்  Thayir"
+  },
+  "chandirashtamam": {
+   "label": "சந்திராஷ்டமம்",
+   "value": "அஸ்தம் சித்திரை"
+  },
+  "naal": {
+   "label": "நாள்",
+   "value": "சம நோக்கு நாள்"
+  },
+  "lagnam": {
+   "label": "லக்னம்",
+   "value": "தனுர் லக்னம் இருப்பு நாழிகை 04 வினாடி 57"
+  },
+  "sunrise": {
+   "label": "சூரிய உதயம்",
+   "value": "06:24 கா / AM"
+  },
+  "sraardha_thithi": {
+   "label": "ஸ்ரார்த திதி",
+   "value": "தசமி"
+  },
+  "thithi": {
+   "label": "திதி",
+   "value": "இன்று மாலை 05:18 PM வரை தசமி பின்பு ஏகாதசி"
+  },
+  "nakshatram": {
+   "label": "நட்சத்திரம்",
+   "value": "இன்று காலை 11:48 AM வரை ரேவதி பின்பு அஸ்வினி"
+  },
+  "subakariyam": {
+   "label": "சுபகாரியம்",
+   "value": "ஆயுதம் பழக, யாத்திரை போக, வார்படஞ் செய்ய, சுபம் பேச சிறந்த நாள்"
+  }
+ },
+ "tomorrow": {
+  "date": "2026-12-20",
+  "weekday_ta": "ஞாயிற்றுக்கிழமை",
+  "tamil_month": "மார்கழி",
+  "tamil_day": 5,
+  "tamil_date": "மார்கழி 5",
+  "items": [
+   {
+    "kind": "festival",
+    "key": "vaikunta_ekadasi",
+    "name": "வைகுண்ட ஏகாதசி",
+    "note": "பெருமாள் கோவில்களில் சொர்க்க வாசல் திறக்கும் நாள். விரதம் இருந்து இரவு கண் விழிப்பர்."
+   },
+   {
+    "kind": "special",
+    "key": "ekadasi",
+    "name": "ஏகாதசி",
+    "note": "பெருமாளுக்கு உகந்த விரத நாள். விஷ்ணு நாமம் சொல்லி வழிபடலாம்; மறுநாள் துவாதசி அன்று விரதம் முடிப்பது வழக்கம்."
+   }
+  ],
+  "weekday_note": {
+   "name": "ஞாயிறு",
+   "note": "சூரிய பகவானுக்கு உகந்த நாள்."
+  }
+ },
+ "cards": [
+  {
+   "file": "cards/2026-12-19.jpg",
+   "tag": "kids",
+   "reason": null,
+   "title": "File:Human–canine friendship - girl hugging her dog tightly at golden hour in Laos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Human%E2%80%93canine_friendship_-_girl_hugging_her_dog_tightly_at_golden_hour_in_Laos.jpg"
+  },
+  {
+   "file": "cards/2026-12-19_god.jpg",
+   "tag": "santoshi",
+   "reason": null,
+   "title": "File:Santoshi 01.01.2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santoshi_01.01.2019.jpg"
+  },
+  {
+   "file": "cards/2026-12-19_nature.jpg",
+   "tag": "nature",
+   "reason": null,
+   "title": "File:Baobab (Adansonia digitata), parque nacional Makgadikgadi Pans, Botsuana, 2018-07-30, DD 03-08 PAN.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata),_parque_nacional_Makgadikgadi_Pans,_Botsuana,_2018-07-30,_DD_03-08_PAN.jpg"
+  },
+  {
+   "file": "cards/2026-12-19_peacock.jpg",
+   "tag": "peacock",
+   "reason": null,
+   "title": "File:Blaue Pfau Pavo cristatus 1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Blaue_Pfau_Pavo_cristatus_1.JPG"
+  },
+  {
+   "file": "cards/2026-12-19_flowers.jpg",
+   "tag": "flowers",
+   "reason": null,
+   "title": "File:Anthophora bimaculata - Jasione montana - Tallinn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthophora_bimaculata_-_Jasione_montana_-_Tallinn.jpg"
+  }
+ ],
+ "notify_line": "காலை வணக்கம்! இன்றைய படம் தயார்.",
+ "source_ok": true
+}
