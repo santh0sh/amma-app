@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-26",
+ "weekday_ta": "சனிக்கிழமை",
+ "tamil_month": "மார்கழி",
+ "tamil_day": 11,
+ "tamil_date": "மார்கழி 11",
+ "items": [],
+ "weekday_note": {
+  "name": "சனி",
+  "note": "பெருமாள், ஆஞ்சநேயர், சனீஸ்வர பகவானுக்கு உகந்த நாள்."
+ },
+ "sheet": {
+  "date": {
+   "label": "தேதி",
+   "value": "- மார்கழி - பராபவ  சனி"
+  },
+  "today": {
+   "label": "இன்று",
+   "value": "கரிநாள்"
+  },
+  "nalla_neram": {
+   "label": "நல்ல நேரம்",
+   "value": "07:45 - 08:45 கா / AM  04:45 - 05:45 மா / PM"
+  },
+  "gowri_nalla_neram": {
+   "label": "கௌரி நல்ல நேரம்",
+   "value": "01:45 - 02:45 கா / AM  09:30 - 10:30 மா / PM"
+  },
+  "rahu_kalam": {
+   "label": "இராகு காலம்",
+   "value": "09.00 - 10.30"
+  },
+  "emagandam": {
+   "label": "எமகண்டம்",
+   "value": "01.30 - 03.00"
+  },
+  "kuligai": {
+   "label": "குளிகை",
+   "value": "06.00 - 07.30"
+  },
+  "soolam": {
+   "label": "சூலம்",
+   "value": "கிழக்கு  Kilakku"
+  },
+  "parigaram": {
+   "label": "பரிகாரம்",
+   "value": "தயிர்  Thayir"
+  },
+  "chandirashtamam": {
+   "label": "சந்திராஷ்டமம்",
+   "value": "மூலம் பூராடம்"
+  },
+  "naal": {
+   "label": "நாள்",
+   "value": "மேல் நோக்கு நாள்"
+  },
+  "lagnam": {
+   "label": "லக்னம்",
+   "value": "தனுர் லக்னம் இருப்பு நாழிகை 03 வினாடி 40"
+  },
+  "sunrise": {
+   "label": "சூரிய உதயம்",
+   "value": "06:27 கா / AM"
+  },
+  "sraardha_thithi": {
+   "label": "ஸ்ரார்த திதி",
+   "value": "திரிதியை"
+  },
+  "thithi": {
+   "label": "திதி",
+   "value": "இன்று காலை 03:31 AM வரை துவிதியை பின்பு திரிதியை"
+  },
+  "nakshatram": {
+   "label": "நட்சத்திரம்",
+   "value": "இன்று காலை 02:56 AM வரை புனர்பூசம் பின்பு பூசம்"
+  },
+  "subakariyam": {
+   "label": "சுபகாரியம்",
+   "value": "ஆயுதம் பழக, யாத்திரை போக, வார்படஞ் செய்ய, சுபம் பேச சிறந்த நாள்"
+  }
+ },
+ "tomorrow": {
+  "date": "2026-12-27",
+  "weekday_ta": "ஞாயிற்றுக்கிழமை",
+  "tamil_month": "மார்கழி",
+  "tamil_day": 12,
+  "tamil_date": "மார்கழி 12",
+  "items": [
+   {
+    "kind": "special",
+    "key": "sankatahara_chathurthi",
+    "name": "சங்கடஹர சதுர்த்தி",
+    "note": "விநாயகருக்கு விரத நாள். சங்கடங்கள் நீங்க வழிபடுவர்; மாலை சந்திர தரிசனத்துக்குப் பின் விரதம் முடிப்பது வழக்கம்."
+   }
+  ],
+  "weekday_note": {
+   "name": "ஞாயிறு",
+   "note": "சூரிய பகவானுக்கு உகந்த நாள்."
+  }
+ },
+ "cards": [
+  {
+   "file": "cards/2026-12-26.jpg",
+   "tag": "nature",
+   "reason": null,
+   "title": "File:Berchtesgaden 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Berchtesgaden_02.jpg"
+  },
+  {
+   "file": "cards/2026-12-26_god.jpg",
+   "tag": "ganesha",
+   "reason": null,
+   "title": "File:DSC 1218-EFFECTS.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DSC_1218-EFFECTS.jpg"
+  },
+  {
+   "file": "cards/2026-12-26_peacock.jpg",
+   "tag": "peacock",
+   "reason": null,
+   "title": "File:Pavo Real Venezolano.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavo_Real_Venezolano.jpg"
+  },
+  {
+   "file": "cards/2026-12-26_flowers.jpg",
+   "tag": "flowers",
+   "reason": null,
+   "title": "File:Anthurium (Flamingoplant) 12-08-2019 (actm) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthurium_(Flamingoplant)_12-08-2019_(actm)_01.jpg"
+  },
+  {
+   "file": "cards/2026-12-26_kids.jpg",
+   "tag": "kids",
+   "reason": null,
+   "title": "File:Girl with swimming board.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Girl_with_swimming_board.jpg"
+  }
+ ],
+ "notify_line": "காலை வணக்கம்! இன்றைய படம் தயார்.",
+ "source_ok": true
+}
