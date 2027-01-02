@@ -1,0 +1,136 @@
+{
+ "date": "2027-01-02",
+ "weekday_ta": "சனிக்கிழமை",
+ "tamil_month": "மார்கழி",
+ "tamil_day": 18,
+ "tamil_date": "மார்கழி 18",
+ "items": [],
+ "weekday_note": {
+  "name": "சனி",
+  "note": "பெருமாள், ஆஞ்சநேயர், சனீஸ்வர பகவானுக்கு உகந்த நாள்."
+ },
+ "sheet": {
+  "date": {
+   "label": "தேதி",
+   "value": "18 - மார்கழி - பராபவ  சனி"
+  },
+  "nalla_neram": {
+   "label": "நல்ல நேரம்",
+   "value": "07:30 - 08:30 கா / AM  04:30 - 05:30 மா / PM"
+  },
+  "gowri_nalla_neram": {
+   "label": "கௌரி நல்ல நேரம்",
+   "value": "10:30 - 11:30 கா / AM  09:30 - 10:30 மா / PM"
+  },
+  "rahu_kalam": {
+   "label": "இராகு காலம்",
+   "value": "09.00 - 10.30"
+  },
+  "emagandam": {
+   "label": "எமகண்டம்",
+   "value": "01.30 - 03.00"
+  },
+  "kuligai": {
+   "label": "குளிகை",
+   "value": "06.00 - 07.30"
+  },
+  "soolam": {
+   "label": "சூலம்",
+   "value": "கிழக்கு  Kilakku"
+  },
+  "parigaram": {
+   "label": "பரிகாரம்",
+   "value": "தயிர்  Thayir"
+  },
+  "chandirashtamam": {
+   "label": "சந்திராஷ்டமம்",
+   "value": "உத்திரட்டாதி ரேவதி"
+  },
+  "naal": {
+   "label": "நாள்",
+   "value": "சம நோக்கு நாள்"
+  },
+  "lagnam": {
+   "label": "லக்னம்",
+   "value": "தனுர் லக்னம் இருப்பு நாழிகை 02 வினாடி 23"
+  },
+  "sunrise": {
+   "label": "சூரிய உதயம்",
+   "value": "06:30 கா / AM"
+  },
+  "sraardha_thithi": {
+   "label": "ஸ்ரார்த திதி",
+   "value": "தசமி"
+  },
+  "thithi": {
+   "label": "திதி",
+   "value": "இன்று மாலை 06:34 PM வரை தசமி பின்பு ஏகாதசி"
+  },
+  "nakshatram": {
+   "label": "நட்சத்திரம்",
+   "value": "இன்று இரவு 11:20 PM வரை சுவாதி பின்பு விசாகம்"
+  },
+  "subakariyam": {
+   "label": "சுபகாரியம்",
+   "value": "ஆயுதம் பழக, யாத்திரை போக, வார்படஞ் செய்ய, சுபம் பேச சிறந்த நாள்"
+  }
+ },
+ "tomorrow": {
+  "date": "2027-01-03",
+  "weekday_ta": "ஞாயிற்றுக்கிழமை",
+  "tamil_month": "மார்கழி",
+  "tamil_day": 19,
+  "tamil_date": "மார்கழி 19",
+  "items": [
+   {
+    "kind": "special",
+    "key": "ekadasi",
+    "name": "ஏகாதசி",
+    "note": "பெருமாளுக்கு உகந்த விரத நாள். விஷ்ணு நாமம் சொல்லி வழிபடலாம்; மறுநாள் துவாதசி அன்று விரதம் முடிப்பது வழக்கம்."
+   }
+  ],
+  "weekday_note": {
+   "name": "ஞாயிறு",
+   "note": "சூரிய பகவானுக்கு உகந்த நாள்."
+  }
+ },
+ "cards": [
+  {
+   "file": "cards/2027-01-02.jpg",
+   "tag": "flowers",
+   "reason": null,
+   "title": "File:Agapanthus cultivar. Zaailing van Agapanthus Lilac Flash. (d.j.b.) 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Agapanthus_cultivar._Zaailing_van_Agapanthus_Lilac_Flash._(d.j.b.)_04.jpg"
+  },
+  {
+   "file": "cards/2027-01-02_god.jpg",
+   "tag": "durga",
+   "reason": null,
+   "title": "File:Extrait de Chandi Mangal de Hazra Chitrakar (Naya Bengale) (1439702942).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Extrait_de_Chandi_Mangal_de_Hazra_Chitrakar_(Naya_Bengale)_(1439702942).jpg"
+  },
+  {
+   "file": "cards/2027-01-02_nature.jpg",
+   "tag": "nature",
+   "reason": null,
+   "title": "File:Albeck Seebachern Fahrweg zum Weissen Kreuz 22112017 2052.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Albeck_Seebachern_Fahrweg_zum_Weissen_Kreuz_22112017_2052.jpg"
+  },
+  {
+   "file": "cards/2027-01-02_peacock.jpg",
+   "tag": "peacock",
+   "reason": null,
+   "title": "File:Majestic Peacock Display at Pench National Park, India.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Majestic_Peacock_Display_at_Pench_National_Park,_India.jpg"
+  },
+  {
+   "file": "cards/2027-01-02_kids.jpg",
+   "tag": "kids",
+   "reason": null,
+   "title": "File:Childhood Joy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Childhood_Joy.jpg"
+  }
+ ],
+ "notify_line": "காலை வணக்கம்! இன்றைய படம் தயார்.",
+ "source_ok": true
+}
